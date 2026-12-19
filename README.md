@@ -34,13 +34,29 @@ Tech stack: React, TypeScript, ASP.NET Core, and PostgreSQL.
 ## Installation and Setup
 
 ### 1. Clone the repo
+git clone https://github.com/cartrleitch/FOReimbursements.git
 
+cd FOReimbursements
+
+### 2. Setup environment variables
+.env in root
 
 | Variable | Description |
 |---|---|
-| DATABASE_URL | PostgreSQL connection string |
-| API_URL | Backend API address |
-| JWT_SECRET | Authentication signing secret |
+| OPENAI_API_KEY | API key for using OpenAI AI features|
+| DB_CONNECTION_STRING | API key for using OpenAI AI features|
+| SmtpSettings__Host | API key for using OpenAI AI features|
+| SmtpSettings__Port | API key for using OpenAI AI features|
+| SmtpSettings__EnableSsl | API key for using OpenAI AI features|
+| SmtpSettings__Username | API key for using OpenAI AI features|
+| SmtpSettings__Password | API key for using OpenAI AI features|
+| Jwt__Key | API key for using OpenAI AI features|
+| Jwt__Issuer | API key for using OpenAI AI features|
+| Jwt__Audience | API key for using OpenAI AI features|
+| VITE_API_URL | API key for using OpenAI AI features|
+| VITE_BUG_REPORT_EMAIL | API key for using OpenAI AI features|
+| VITE_REIMBURSEMENT_REPORT_EMAIL | API key for using OpenAI AI features|
+
 ## Screenshots
 
 ### Dashboard
