@@ -3,6 +3,14 @@ Web app built for Five Oaks Church to improve its existing expense reimbursement
 
 Tech stack: React, TypeScript, ASP.NET Core, and PostgreSQL.
 
+## Features
+- User authentication and authorization
+- AI autofill of purcase details from receipt using OpenAI API
+- View reimbursement request history
+- Manage submitted reimbursement requests
+- Automatically consolidates data into a readable format and emails it to admin for further processing
+- Administrative dashboard for managing users and reimbursement requests
+
 ## Screenshots
 
 ### Dashboard
