@@ -71,7 +71,6 @@ FOReimbursements/
 │   │   ├── Components/  
 │   │   ├── HelperFunctions/  
 │   │   ├── services/  
-│   │   └── App.tsx  
 │   └── package.json  
 │  
 ├── RS25/  
