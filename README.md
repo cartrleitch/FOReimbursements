@@ -62,7 +62,7 @@ At root run:
 docker compose up --build
 
 ## Project Structure
-FOReimbursements/
+FOReimbursements/  
 │  
 ├── rs25-client/  
 │   ├── src/  
