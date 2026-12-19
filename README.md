@@ -31,6 +31,16 @@ Tech stack: React, TypeScript, ASP.NET Core, and PostgreSQL.
 - Docker
 - GitHub
 
+## Installation and Setup
+
+### 1. Clone the repo
+
+
+| Variable | Description |
+|---|---|
+| DATABASE_URL | PostgreSQL connection string |
+| API_URL | Backend API address |
+| JWT_SECRET | Authentication signing secret |
 ## Screenshots
 
 ### Dashboard
