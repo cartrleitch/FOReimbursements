@@ -63,28 +63,28 @@ docker compose up --build
 
 ## Project Structure
 FOReimbursements/
-│
-├── rs25-client/
-│   ├── src/
-│   │   ├── App/
-│   │   ├── Auth/
-│   │   ├── Components/
-│   │   ├── HelperFunctions/
-│   │   ├── services/
-│   │   └── App.tsx
-│   └── package.json
-│
-├── RS25/
-│   ├── Controllers/
-│   ├── Models/
-│   ├── Services/
-│   ├── Data/
-│   └── Program.cs
-│
-├── docs/
-│   └── images/
-│
-└── README.md
+│  
+├── rs25-client/  
+│   ├── src/  
+│   │   ├── App/  
+│   │   ├── Auth/  
+│   │   ├── Components/  
+│   │   ├── HelperFunctions/  
+│   │   ├── services/  
+│   │   └── App.tsx  
+│   └── package.json  
+│  
+├── RS25/  
+│   ├── Controllers/  
+│   ├── Models/  
+│   ├── Services/  
+│   ├── Data/  
+│   └── Program.cs  
+│  
+├── docs/  
+│   └── images/  
+│  
+└── README.md  
 
 ## Screenshots
 
