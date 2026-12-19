@@ -57,6 +57,10 @@ cd FOReimbursements
 | VITE_BUG_REPORT_EMAIL | Email for receiving bug reports |
 | VITE_REIMBURSEMENT_REPORT_EMAIL | Email for receiving reimbursement requests |
 
+### 3. Docker compose up
+At root run:
+docker compose up --build
+
 ## Screenshots
 
 ### Dashboard
