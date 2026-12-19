@@ -8,8 +8,8 @@ Tech stack: React, TypeScript, ASP.NET Core, and PostgreSQL.
 ### Dashboard
 ![Dashboard](docs/images/reim_dashboard.png)
 
-### Dashboard
+### Account
 ![Account](docs/images/reim_account.png)
 
-### Dashboard
+### AI Autofill from Receipt
 ![AIAutoFill](docs/images/reim_aiautofill.png)
