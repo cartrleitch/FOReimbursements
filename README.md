@@ -5,11 +5,31 @@ Tech stack: React, TypeScript, ASP.NET Core, and PostgreSQL.
 
 ## Features
 - User authentication and authorization
-- AI autofill of purcase details from receipt using OpenAI API
+- AI autofill of purchase details from receipts using OpenAI API
 - View reimbursement request history
 - Manage submitted reimbursement requests
 - Automatically consolidates data into a readable format and emails it to admin for further processing
 - Administrative dashboard for managing users and reimbursement requests
+
+## Tech stack
+
+### Frontend
+- React
+- CSS
+- TypeScript
+- HTML
+
+### Backend
+- ASP.NET Core
+- C#
+- Entity Framework Core
+
+### Database
+- PostgreSQL
+
+### Tools
+- Docker
+- GitHub
 
 ## Screenshots
 
