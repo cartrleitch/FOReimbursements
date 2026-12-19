@@ -95,3 +95,10 @@ FOReimbursements/
 
 ### AI Autofill from Receipt
 ![AIAutoFill](docs/images/reim_aiautofill.png)
+
+## Planned Features
+- Using QuickBooks API to automatically submit reimbursement info upon approval
+- Automatically determine account for payment
+- Send receipt files in reimbursement request emails, not just as part of the PDF
+- Enable bulk upload of receipts
+- Allow users to submitting missing info for reimbursement requests if necessary
