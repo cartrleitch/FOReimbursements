@@ -44,18 +44,18 @@ cd FOReimbursements
 | Variable | Description |
 |---|---|
 | OPENAI_API_KEY | API key for using OpenAI AI features|
-| DB_CONNECTION_STRING | API key for using OpenAI AI features|
-| SmtpSettings__Host | API key for using OpenAI AI features|
-| SmtpSettings__Port | API key for using OpenAI AI features|
-| SmtpSettings__EnableSsl | API key for using OpenAI AI features|
-| SmtpSettings__Username | API key for using OpenAI AI features|
-| SmtpSettings__Password | API key for using OpenAI AI features|
-| Jwt__Key | API key for using OpenAI AI features|
-| Jwt__Issuer | API key for using OpenAI AI features|
-| Jwt__Audience | API key for using OpenAI AI features|
-| VITE_API_URL | API key for using OpenAI AI features|
-| VITE_BUG_REPORT_EMAIL | API key for using OpenAI AI features|
-| VITE_REIMBURSEMENT_REPORT_EMAIL | API key for using OpenAI AI features|
+| DB_CONNECTION_STRING | Connection string for DB|
+| SmtpSettings__Host | SMTP service host URL |
+| SmtpSettings__Port | 587, most likely|
+| SmtpSettings__EnableSsl | true, most likely to enable SSL|
+| SmtpSettings__Username | Email to be used for sending emails from app |
+| SmtpSettings__Password | SMTP password for email |
+| Jwt__Key | Key for using JWT |
+| Jwt__Issuer | RS25 |
+| Jwt__Audience | RS25Client |
+| VITE_API_URL | http://localhost:5000 when running locally |
+| VITE_BUG_REPORT_EMAIL | Email for receiving bug reports |
+| VITE_REIMBURSEMENT_REPORT_EMAIL | Email for receiving reimbursement requests |
 
 ## Screenshots
 
